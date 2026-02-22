@@ -54,7 +54,7 @@ This solution demonstrates:
 
 ## Live Application
 
-https://partyrock.aws/u/DeeplomatProject/cd7-6uKM7/SmartDay-Optimizer
+https://partyrock.aws/u/DeeplomatProject/efCCg8T_D/CloudSage/snapshot/MGe165hG5
 
 ---
 
