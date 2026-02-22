@@ -60,7 +60,7 @@ https://partyrock.aws/u/DeeplomatProject/efCCg8T_D/CloudSage/snapshot/MGe165hG5
 
 ## Preview
 
-![CloudSage Preview](screenshots/cloudsage-preview.png)
+![CloudSage Preview](Screenshots.png))
 
 ---
 
