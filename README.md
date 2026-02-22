@@ -1,61 +1,71 @@
-# cloudsage-partyrock-app
+# CloudSage – AI-Powered Cloud Advisory Assistant
 
-A Generative AI project built with Amazon Bedrock (PartyRock), showcasing Cloud Sage assistant capabilities.  
-This tool helps you with cloud computing project ideas, troubleshooting assistance, and learning recommendations. Select your desired area of focus and provide relevant details to get personalized advice.
-
-# ☁️ CloudSage – Your AI Cloud Mentor
-
-CloudSage is a no-code generative AI app designed to support cloud enthusiasts, developers, and learners with personalized insights and guidance across cloud computing topics.
-
-[![Live App]([https://github.com/Deeplomatcode/cloudsage-partyrock-app](https://partyrock.aws/u/DeeplomatProject/cd7-6uKM7/SmartDay-Optimizer))
+CloudSage is a generative AI application built using Amazon Bedrock (PartyRock) to provide structured cloud computing guidance, troubleshooting insights, and project recommendations.
 
 ---
 
-## 🧠 What is CloudSage?
+## Overview
 
-**CloudSage** helps you:  
-- Generate project ideas in the cloud space  
-- Troubleshoot AWS/cloud-related challenges  
-- Get smart learning recommendations  
-- Personalize advice by selecting areas of focus and providing context  
+CloudSage demonstrates practical AI integration for cloud advisory workflows. The application leverages foundation models via Amazon Bedrock to deliver contextual recommendations based on user-selected focus areas and input prompts.
 
-> Built using **Amazon Bedrock** via the **PartyRock** platform — no coding required!
+The project illustrates how generative AI can be embedded into cloud advisory systems without traditional backend infrastructure.
 
 ---
 
-## ✨ Key Features
+## Core Capabilities
 
-- 🎯 Personalized cloud learning paths  
-- 🛠️ Troubleshooting support for AWS/cloud issues  
-- 🌱 Project inspiration for cloud portfolios  
-- 🚀 Powered by Foundation Models (LLMs) from Amazon Bedrock  
-- 🧩 Built entirely with no-code via PartyRock
-
----
-
-## 🌍 Live Preview
-
-Launch the app in your browser, no sign-in required:  
-
-👉 **(https://partyrock.aws/u/DeeplomatProject/cd7-6uKM7/SmartDay-Optimizer)**
+- Cloud project idea generation  
+- AWS troubleshooting assistance  
+- Personalized cloud learning recommendations  
+- Context-aware advisory responses  
+- Prompt-engineered workflow structuring  
 
 ---
 
-## 📸 Preview Screenshot
+## Technology Stack
 
-[Preview Image](https://partyrock.aws/u/DeeplomatProject/efCCg8T_D/CloudSage/snapshot/MGe165hG5)
+- Amazon Bedrock (PartyRock)
+- Foundation Models (LLMs)
+- Prompt Engineering
+- Managed cloud AI environment
 
 ---
 
-| Tech               | Role                             |
-| ------------------ | -------------------------------- |
-| **PartyRock**      | App builder interface            |
-| **Amazon Bedrock** | Powers LLM interaction           |
-| **Generative AI**  | Delivers real-time cloud advice  |
-| **No-code**        | Rapid development without coding |
+## Architectural Perspective
 
+This solution demonstrates:
 
-> Add a screenshot below. Place your image in a `screenshots/` folder.
+- Structured prompt design for consistent AI outputs  
+- AI-assisted advisory workflows  
+- Managed foundation model integration  
+- Rapid AI solution prototyping using cloud-native tools  
 
-```md
+---
+
+## Business Use Cases
+
+- AI-powered cloud advisory assistants  
+- Developer support tools  
+- Technical knowledge assistants  
+- SaaS advisory feature prototyping  
+- Internal cloud enablement platforms  
+
+---
+
+## Live Application
+
+https://partyrock.aws/u/DeeplomatProject/cd7-6uKM7/SmartDay-Optimizer
+
+---
+
+## Preview
+
 ![CloudSage Preview](screenshots/cloudsage-preview.png)
+
+---
+
+## Author
+
+Mohammed Bakare  
+AWS Certified Cloud Practitioner  
+LinkedIn: https://www.linkedin.com/in/mohammed-bakare-94a655288
