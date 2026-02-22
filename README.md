@@ -1,71 +1,82 @@
 # CloudSage – AI-Powered Cloud Advisory Assistant
 
-CloudSage is a generative AI application built using Amazon Bedrock (PartyRock) to provide structured cloud computing guidance, troubleshooting insights, and project recommendations.
+CloudSage is a generative AI cloud advisory solution built on **Amazon Bedrock** using the PartyRock platform.
+
+It delivers structured cloud guidance, troubleshooting insights, and project recommendations tailored to user context — demonstrating how foundation models can power practical advisory workflows.
 
 ---
 
-## Overview
+## Business Problem
 
-CloudSage demonstrates practical AI integration for cloud advisory workflows. The application leverages foundation models via Amazon Bedrock to deliver contextual recommendations based on user-selected focus areas and input prompts.
+Cloud learners and technical teams often struggle with:
 
-The project illustrates how generative AI can be embedded into cloud advisory systems without traditional backend infrastructure.
-
----
-
-## Core Capabilities
-
-- Cloud project idea generation  
-- AWS troubleshooting assistance  
-- Personalized cloud learning recommendations  
-- Context-aware advisory responses  
-- Prompt-engineered workflow structuring  
+- Unstructured troubleshooting guidance  
+- Overwhelming documentation  
+- Lack of contextual project direction  
+- Generic AI responses without structure  
 
 ---
 
-## Technology Stack
+## Solution
 
-- Amazon Bedrock (PartyRock)
-- Foundation Models (LLMs)
-- Prompt Engineering
-- Managed cloud AI environment
+CloudSage provides:
 
----
+- Context-aware cloud project recommendations  
+- Structured troubleshooting assistance  
+- Personalized learning pathways  
+- Action-oriented, formatted advisory responses  
 
-## Architectural Perspective
-
-This solution demonstrates:
-
-- Structured prompt design for consistent AI outputs  
-- AI-assisted advisory workflows  
-- Managed foundation model integration  
-- Rapid AI solution prototyping using cloud-native tools  
+The system uses foundation models through Amazon Bedrock to generate structured, context-driven output based on selected advisory type and detailed input.
 
 ---
 
-## Business Use Cases
+## Live Demo
 
-- AI-powered cloud advisory assistants  
-- Developer support tools  
-- Technical knowledge assistants  
-- SaaS advisory feature prototyping  
-- Internal cloud enablement platforms  
-
----
-
-## Live Application
-
-https://partyrock.aws/u/DeeplomatProject/efCCg8T_D/CloudSage/snapshot/MGe165hG5
+🔗 https://partyrock.aws/u/DeeplomatProject/efCCg8T_D/CloudSage/snapshot/MGe165hG5
 
 ---
 
 ## Preview
 
-![CloudSage Preview](Screenshots.png))
+<p align="center">
+  <img src="Screenshots.png" width="900" alt="CloudSage Application Preview"/>
+</p>
+
+---
+
+## Architecture Overview
+
+1. User selects advisory type  
+2. Contextual input is captured  
+3. Foundation model generates structured output  
+4. Response is formatted into actionable guidance  
+
+---
+
+## Technology Stack
+
+- Amazon Bedrock  
+- PartyRock  
+- Generative AI (LLMs)  
+- Prompt Engineering  
+- Structured Response Design  
+
+---
+
+## Potential Use Cases
+
+- AI-powered cloud advisory tools  
+- Technical support assistants  
+- Internal cloud enablement platforms  
+- Structured AI troubleshooting systems  
+- AI learning assistants  
 
 ---
 
 ## Author
 
 Mohammed Bakare  
-AWS Certified Cloud Practitioner  
-LinkedIn: https://www.linkedin.com/in/mohammed-bakare-94a655288
+Solutions Architect  
+
+LinkedIn: https://www.linkedin.com/in/mohammed-bakare-94a655288  
+GitHub: https://github.com/Deeplomatcode
