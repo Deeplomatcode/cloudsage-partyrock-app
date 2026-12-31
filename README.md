@@ -1,82 +1,27 @@
-# CloudSage – AI-Powered Cloud Advisory Assistant
+# CloudSage
 
-CloudSage is a generative AI cloud advisory solution built on **Amazon Bedrock** using the PartyRock platform.
+A generative AI app that suggests cloud projects, helps with troubleshooting and recommends what to learn next.
 
-It delivers structured cloud guidance, troubleshooting insights, and project recommendations tailored to user context — demonstrating how foundation models can power practical advisory workflows.
+> **Status: no-code prototype.** CloudSage was built in PartyRock, Amazon Bedrock's app builder. The app runs there, so this repository contains only this description and a screenshot.
 
----
+**Try it:** [CloudSage on PartyRock](https://partyrock.aws/u/DeeplomatProject/efCCg8T_D/CloudSage/snapshot/MGe165hG5)
 
-## Business Problem
+![CloudSage screenshot](Screenshots.png)
 
-Cloud learners and technical teams often struggle with:
+## How it works
 
-- Unstructured troubleshooting guidance  
-- Overwhelming documentation  
-- Lack of contextual project direction  
-- Generic AI responses without structure  
+1. Choose the type of advice you need.
+2. Describe your situation, such as your experience level or the problem you're facing.
+3. The app generates structured recommendations.
+4. Ask follow-up questions in the chat.
 
----
+## What it demonstrates
 
-## Solution
-
-CloudSage provides:
-
-- Context-aware cloud project recommendations  
-- Structured troubleshooting assistance  
-- Personalized learning pathways  
-- Action-oriented, formatted advisory responses  
-
-The system uses foundation models through Amazon Bedrock to generate structured, context-driven output based on selected advisory type and detailed input.
-
----
-
-## Live Demo
-
-🔗 https://partyrock.aws/u/DeeplomatProject/efCCg8T_D/CloudSage/snapshot/MGe165hG5
-
----
-
-## Preview
-
-<p align="center">
-  <img src="Screenshots.png" width="900" alt="CloudSage Application Preview"/>
-</p>
-
----
-
-## Architecture Overview
-
-1. User selects advisory type  
-2. Contextual input is captured  
-3. Foundation model generates structured output  
-4. Response is formatted into actionable guidance  
-
----
-
-## Technology Stack
-
-- Amazon Bedrock  
-- PartyRock  
-- Generative AI (LLMs)  
-- Prompt Engineering  
-- Structured Response Design  
-
----
-
-## Potential Use Cases
-
-- AI-powered cloud advisory tools  
-- Technical support assistants  
-- Internal cloud enablement platforms  
-- Structured AI troubleshooting systems  
-- AI learning assistants  
-
----
+- Using prompts to turn a short description into structured advice
+- Combining form inputs, generated text and chat in one app
+- Testing an AI product idea quickly, without building a backend
 
 ## Author
 
-Mohammed Bakare  
-Solutions Architect  
-
-LinkedIn: https://www.linkedin.com/in/mohammed-bakare-94a655288  
-GitHub: https://github.com/Deeplomatcode
+Mohammed Bakare, Solutions Architect  
+LinkedIn: https://www.linkedin.com/in/mohammed-bakare-94a655288
